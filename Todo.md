@@ -1,1 +1,3 @@
 - DebuggerDisplay
+- LoggerBase
+- namespaces and internals
