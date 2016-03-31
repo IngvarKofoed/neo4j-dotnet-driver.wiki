@@ -1,3 +1,4 @@
 - DebuggerDisplay
 - LoggerBase
 - namespaces and internals
+- SocketExtensions has dead code
